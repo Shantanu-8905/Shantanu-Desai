@@ -22,11 +22,7 @@
       ]
     },
     {
-<<<<<<< HEAD
       "source": "/(audio|img)/(.*)",
-=======
-      "source": "/audio/(.*)",
->>>>>>> c0524b835fdfc10c550c65becc17aa545f5ef025
       "headers": [
         {
           "key": "Cache-Control",
