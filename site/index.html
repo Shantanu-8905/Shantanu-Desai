@@ -321,7 +321,7 @@ const nav=$('nav'),menu=$('menu'),shutNav=()=>{nav.classList.remove('open');menu
 const edge=()=>$('hd').classList.toggle('on',scrollY>8);addEventListener('scroll',edge,{passive:true});edge();
 if(!calm){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('off');io.unobserve(e.target)}}),{threshold:.06});document.querySelectorAll('.rv').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('off');io.observe(e)}})}
 fetch('resume.pdf',{method:'HEAD'}).then(x=>{if(x.ok&&/pdf/.test(x.headers.get('content-type')||'')){document.querySelectorAll('.cv').forEach(e=>e.hidden=false);document.querySelectorAll('.nocv').forEach(e=>e.hidden=true)}}).catch(()=>{});
-{const p=new Image();p.id='photo';p.alt='Shantanu Desai';p.onload=()=>{$('about').classList.add('ph');$('about').prepend(p)};p.src='Photo.jpg'}
+{const p=new Image();p.id='photo';p.alt='Shantanu Desai';p.onload=()=>{$('about').classList.add('ph');$('about').prepend(p)};p.src='photo.jpg'}
 }
 </script>
 <script>
