@@ -1,11 +1,11 @@
 # Shantanu Desai, portfolio
 
 Plain HTML, CSS and JavaScript, with Three.js from a CDN.
-<<<<<<< HEAD
+<!-- <<<<<<< HEAD
 =======
 <<<<<<< HEAD
 >>>>>>> a9d31827e256d73f2f81431984e87994fbcccac8
-Design file: https://www.figma.com/design/djrcT77O09uCjbNegcI7fu
+Design file: https://www.figma.com/design/djrcT77O09uCjbNegcI7fu -->
 
 ## Add your files
 - Photo: save it as `site/photo.jpg`, at least 900 px wide. It is cropped to an upright shape and appears in About.
